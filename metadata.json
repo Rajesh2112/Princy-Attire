@@ -1,0 +1,8 @@
+{
+  "name": "Princy Attire",
+  "description": "A secure e-commerce platform for selling ethnic wear with integrated payment processing and intuitive product categorization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
